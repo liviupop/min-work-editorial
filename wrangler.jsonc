@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "min-work-editorial",
+  "main": "./worker.js",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/subscribe"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SUBSCRIBERS",
+      "id": "7bfc9acae4dc4505957ed97451ee24e6",
+      "preview_id": "7bfc9acae4dc4505957ed97451ee24e6"
+    }
+  ]
+}

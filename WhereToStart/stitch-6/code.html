@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Writing — min.work</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=DM+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#fffbff",
+              "secondary": "#516352",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#3a4b3b",
+              "tertiary-fixed-dim": "#6cd8ca",
+              "tertiary-container": "#008378",
+              "on-primary-fixed-variant": "#7b2e18",
+              "primary-container": "#b65a40",
+              "inverse-surface": "#32302c",
+              "on-background": "#1d1b18",
+              "on-tertiary-fixed": "#00201d",
+              "on-tertiary-fixed-variant": "#005049",
+              "surface-dim": "#ded9d3",
+              "surface-container-high": "#ece7e1",
+              "surface-container-highest": "#e7e2dc",
+              "error": "#ba1a1a",
+              "background": "#fef8f2",
+              "secondary-fixed-dim": "#b8ccb7",
+              "on-primary-fixed": "#3b0900",
+              "surface-container-low": "#f8f3ed",
+              "on-secondary-fixed": "#0f1f12",
+              "inverse-on-surface": "#f5f0ea",
+              "secondary-container": "#d1e5d0",
+              "on-secondary": "#ffffff",
+              "surface-container": "#f2ede7",
+              "error-container": "#ffdad6",
+              "primary-fixed": "#ffdbd1",
+              "surface": "#fef8f2",
+              "primary": "#97422a",
+              "outline-variant": "#dbc1ba",
+              "on-tertiary-container": "#f4fffc",
+              "primary-fixed-dim": "#ffb5a0",
+              "surface-tint": "#9a452c",
+              "on-surface-variant": "#55423d",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e7e2dc",
+              "on-secondary-container": "#556756",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fef8f2",
+              "on-surface": "#1d1b18",
+              "tertiary": "#00685f",
+              "outline": "#88726c",
+              "secondary-fixed": "#d4e8d3",
+              "inverse-primary": "#ffb5a0",
+              "tertiary-fixed": "#89f5e6"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"],
+              "serif": ["Playfair Display", "serif"],
+              "sans": ["DM Sans", "sans-serif"],
+              "mono": ["JetBrains Mono", "monospace"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #fef8f2; /* surface token */
+        -webkit-font-smoothing: antialiased;
+      }
+      .blog-container {
+        max-width: 680px;
+      }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 w-full bg-[#fef8f2]/80 backdrop-blur-xl dark:bg-[#1d1b18]/80 shadow-[0_20px_40px_rgba(85,66,61,0.06)] dark:shadow-none">
+<div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center">
+<a class="flex items-center text-xl tracking-tight text-[#1d1b18] dark:text-[#fef8f2] font-semibold" href="/">
+                min.work
+            </a>
+<div class="hidden md:flex items-center space-x-8 font-sans">
+<a class="text-[#1d1b18] dark:text-[#fef8f2] opacity-80 hover:opacity-100 transition-opacity duration-300" href="#">About</a>
+<a class="text-[#97422a] font-semibold border-b-2 border-[#97422a] pb-1 hover:opacity-100 transition-opacity duration-300" href="/blog">Blog</a>
+<button class="bg-[#97422a] text-white px-5 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition-all active:scale-[0.98]">
+                    Subscribe
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="blog-container mx-auto px-6 py-24 md:py-32">
+<!-- Page Header -->
+<header class="mb-20">
+<p class="font-mono text-[10px] uppercase tracking-[0.2em] text-primary mb-4">Archive &amp; Perspectives</p>
+<h1 class="font-serif text-5xl md:text-6xl text-on-surface font-light tracking-tight">Writing</h1>
+</header>
+<!-- Post List -->
+<div class="space-y-0">
+<!-- Post Entry 1 -->
+<article class="group py-12 border-b border-outline-variant/20">
+<div class="flex flex-col space-y-4">
+<div class="flex items-center space-x-4 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant/60">
+<span>Jan 14, 2026</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>12 min read</span>
+</div>
+<h2 class="font-sans text-2xl md:text-3xl font-medium leading-tight transition-colors duration-300 group-hover:text-primary">
+<a href="#">The architecture of quiet digital spaces: designing for focus in a noisy world.</a>
+</h2>
+<p class="font-sans text-on-surface-variant leading-relaxed opacity-80 line-clamp-2">
+                        How we build environments that respect human attention. Exploring the intersection of digital minimalism and spatial psychology in modern product design.
+                    </p>
+<div class="pt-2">
+<a class="font-mono text-xs uppercase tracking-widest text-primary flex items-center group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-sm ml-2 transition-transform duration-300 group-hover/link:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Post Entry 2 -->
+<article class="group py-12 border-b border-outline-variant/20">
+<div class="flex flex-col space-y-4">
+<div class="flex items-center space-x-4 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant/60">
+<span>Dec 02, 2025</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>8 min read</span>
+</div>
+<h2 class="font-sans text-2xl md:text-3xl font-medium leading-tight transition-colors duration-300 group-hover:text-primary">
+<a href="#">Analog rituals in a high-fidelity age.</a>
+</h2>
+<p class="font-sans text-on-surface-variant leading-relaxed opacity-80 line-clamp-2">
+                        The case for fountain pens, vinyl records, and physical planners. Finding the tactile balance when our professional lives are entirely intangible.
+                    </p>
+<div class="pt-2">
+<a class="font-mono text-xs uppercase tracking-widest text-primary flex items-center group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-sm ml-2 transition-transform duration-300 group-hover/link:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Post Entry 3 -->
+<article class="group py-12 border-b border-outline-variant/20">
+<div class="flex flex-col space-y-4">
+<div class="flex items-center space-x-4 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant/60">
+<span>Nov 15, 2025</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>5 min read</span>
+</div>
+<h2 class="font-sans text-2xl md:text-3xl font-medium leading-tight transition-colors duration-300 group-hover:text-primary">
+<a href="#">Simplicity is not a destination.</a>
+</h2>
+<p class="font-sans text-on-surface-variant leading-relaxed opacity-80 line-clamp-2">
+                        A reflection on the ongoing effort required to maintain clarity. Simplicity is a practice of constant editing, not a one-time aesthetic choice.
+                    </p>
+<div class="pt-2">
+<a class="font-mono text-xs uppercase tracking-widest text-primary flex items-center group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-sm ml-2 transition-transform duration-300 group-hover/link:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Post Entry 4 -->
+<article class="group py-12 border-b border-outline-variant/20">
+<div class="flex flex-col space-y-4">
+<div class="flex items-center space-x-4 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant/60">
+<span>Oct 28, 2025</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>15 min read</span>
+</div>
+<h2 class="font-sans text-2xl md:text-3xl font-medium leading-tight transition-colors duration-300 group-hover:text-primary">
+<a href="#">On the longevity of digital tools.</a>
+</h2>
+<p class="font-sans text-on-surface-variant leading-relaxed opacity-80 line-clamp-2">
+                        Why we should build software that lasts decades instead of months. Examining the principles of sustainable software development and maintenance.
+                    </p>
+<div class="pt-2">
+<a class="font-mono text-xs uppercase tracking-widest text-primary flex items-center group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-sm ml-2 transition-transform duration-300 group-hover/link:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Post Entry 5 -->
+<article class="group py-12">
+<div class="flex flex-col space-y-4">
+<div class="flex items-center space-x-4 font-mono text-[11px] uppercase tracking-widest text-on-surface-variant/60">
+<span>Sep 12, 2025</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>6 min read</span>
+</div>
+<h2 class="font-sans text-2xl md:text-3xl font-medium leading-tight transition-colors duration-300 group-hover:text-primary">
+<a href="#">The beauty of the "Small Web".</a>
+</h2>
+<p class="font-sans text-on-surface-variant leading-relaxed opacity-80 line-clamp-2">
+                        Reclaiming the internet for independent creators and personal homepages. Why the decentralization of digital presence matters now more than ever.
+                    </p>
+<div class="pt-2">
+<a class="font-mono text-xs uppercase tracking-widest text-primary flex items-center group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-sm ml-2 transition-transform duration-300 group-hover/link:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-24 pt-12 flex justify-center border-t border-outline-variant/10">
+<button class="font-mono text-xs uppercase tracking-widest text-on-surface-variant hover:text-primary transition-all flex items-center group">
+                Older Perspectives
+                <span class="material-symbols-outlined text-sm ml-2 transition-transform duration-300 group-hover:translate-y-1">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-[#fef8f2] dark:bg-[#1d1b18] border-t border-[#1d1b18]/10 mt-32">
+<div class="max-w-7xl mx-auto px-8 flex flex-row justify-between items-center">
+<div class="font-mono text-xs uppercase tracking-widest text-[#1d1b18] dark:text-[#fef8f2]">
+<span class="font-bold text-[#97422a] mr-4">min.work</span>
+                (c) 2026 min.work
+            </div>
+<div class="flex items-center space-x-6">
+<a class="font-mono text-xs uppercase tracking-widest text-[#1d1b18] dark:text-[#fef8f2] opacity-60 hover:opacity-100 hover:text-[#97422a] transition-all" href="mailto:hello@min.work">hello@min.work</a>
+<a class="opacity-60 hover:opacity-100 hover:text-[#97422a] transition-all" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+<a class="opacity-60 hover:opacity-100 hover:text-[#97422a] transition-all" href="#">
+<span class="material-symbols-outlined text-xl">post_add</span>
+</a>
+<a class="opacity-60 hover:opacity-100 hover:text-[#97422a] transition-all" href="#">
+<span class="material-symbols-outlined text-xl">rss_feed</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

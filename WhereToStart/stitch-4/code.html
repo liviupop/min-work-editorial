@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "primary": "#97422a",
+              "on-primary-fixed": "#3b0900",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e6e2dd",
+              "background": "#fef8f3",
+              "surface-container-high": "#ece7e2",
+              "secondary": "#5f5e5e",
+              "tertiary-container": "#b65a40",
+              "surface-variant": "#e6e2dd",
+              "outline-variant": "#dbc1ba",
+              "on-tertiary": "#ffffff",
+              "inverse-on-surface": "#f5f0eb",
+              "primary-container": "#b65a40",
+              "surface-bright": "#fef8f3",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-error-container": "#93000a",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary-fixed-variant": "#474747",
+              "surface": "#fef8f3",
+              "on-primary-container": "#fffbff",
+              "on-background": "#1d1b19",
+              "on-secondary-container": "#656464",
+              "on-tertiary-fixed": "#3b0900",
+              "surface-container-low": "#f8f3ee",
+              "primary-fixed": "#ffdbd1",
+              "outline": "#88726c",
+              "on-surface-variant": "#55423d",
+              "error": "#ba1a1a",
+              "tertiary-fixed-dim": "#ffb5a0",
+              "inverse-surface": "#32302d",
+              "secondary-fixed": "#e4e2e1",
+              "on-tertiary-fixed-variant": "#7b2e18",
+              "inverse-primary": "#ffb5a0",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1d1b19",
+              "tertiary-fixed": "#ffdbd1",
+              "surface-container": "#f2ede8",
+              "surface-dim": "#ded9d4",
+              "tertiary": "#97422a",
+              "secondary-container": "#e4e2e1",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#ffb5a0",
+              "surface-tint": "#9a452c",
+              "on-primary-fixed-variant": "#7b2e18"
+            },
+            fontFamily: {
+              "serif": ["Playfair Display", "serif"],
+              "headline": ["Playfair Display", "serif"],
+              "body": ["Playfair Display", "serif"],
+              "label": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Navigation Shell -->
+<nav class="bg-[#fef8f3] dark:bg-[#121212] flex justify-between items-center w-full px-8 md:px-24 py-6 max-w-screen-2xl mx-auto font-serif Playfair Display tracking-tight text-on-surface">
+<div class="text-2xl font-bold tracking-tighter text-[#2C2C2C] dark:text-[#fef8f3]">
+            min.work
+        </div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-[#97422a] dark:text-[#c4654a] border-b-2 border-[#97422a] pb-1 hover:text-[#97422a] transition-colors duration-300" href="#">About</a>
+<a class="text-[#2C2C2C] dark:text-[#ded9d4] hover:text-[#97422a] transition-colors duration-300" href="#">Blog</a>
+<button class="bg-primary text-on-primary px-8 py-2 text-sm font-bold tracking-widest scale-95 duration-200 ease-in-out hover:opacity-90">
+                Subscribe
+            </button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary">menu</span>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="max-w-screen-2xl mx-auto px-8 md:px-24 pt-24 pb-32">
+<article class="max-w-3xl mx-auto">
+<!-- Header Section -->
+<header class="mb-24">
+<span class="text-primary font-bold text-xs tracking-[0.2em] uppercase mb-4 block">Volume I — The Foundations</span>
+<h1 class="text-6xl md:text-8xl font-black leading-[0.9] tracking-tighter mb-12">
+                    The <br/>Manifesto.
+                </h1>
+<div class="w-full aspect-[16/9] bg-surface-container-highest mb-12 overflow-hidden">
+<img alt="Editorial Minimalism" class="w-full h-full object-cover" data-alt="Minimalist interior with a single classic wooden chair next to a large window casting soft natural light and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoaZtYkp07lTIDGm-4DOsMgLbNkEpk4wn9X73e5qL4MR7er5WegObe7oZf2YqiJiN64TIJetab_5U5Avi6Gol5T9bfWfjlwGxET-V0nMgvNCjsE-eO3ySkBBWZ7cynbgG7RhXLSBdc9sN0ymfUL8S3XCwH5Q-DQvhxntSg5O_Xp7D8gSC89cIa-EKNU6MnWgUAPtwEJKoc1hNF5XGq8hhN3Mqm9_oD_ucYmbEwKl3T0negh0e5CuawJQnheoqhpVYQyCgTSxfiHlg"/>
+</div>
+<p class="text-2xl italic text-on-surface-variant leading-relaxed font-normal">
+                    Rejecting the noise of the digital age to find beauty in the essential. A commitment to focus, craftsmanship, and the slow work that matters.
+                </p>
+</header>
+<!-- Body Content -->
+<div class="space-y-16 text-lg leading-[1.8] text-on-surface/90">
+<section>
+<h2 class="text-3xl font-bold mb-8 text-on-surface">I. The Tyranny of the Immediate</h2>
+<p class="mb-8">
+                        In an era defined by the notification and the infinite scroll, we have traded depth for breadth. Our attention is fragmented, sold to the highest bidder in a marketplace of distractions. At min.work, we believe that the most valuable work happens in the quiet spaces between the noise.
+                    </p>
+<p>
+                        We advocate for a return to the long-form thought. The deliberate action. The refusal to be "always on." True innovation doesn't arrive via a push notification; it is cultivated through hours of focused, uninterrupted engagement with difficult problems.
+                    </p>
+</section>
+<!-- Pull Quote -->
+<aside class="py-12 px-10 bg-surface-container-low border-l-4 border-primary italic">
+<p class="text-2xl md:text-3xl font-medium leading-snug text-primary">
+                        "Simplicity is not the absence of complexity, but the mastery over it."
+                    </p>
+<cite class="block mt-6 text-sm not-italic font-bold tracking-widest uppercase opacity-60">— The Editorial Sovereignty</cite>
+</aside>
+<section>
+<h2 class="text-3xl font-bold mb-8 text-on-surface">II. The Handcrafted Digital</h2>
+<p class="mb-8">
+                        We treat pixels with the same reverence a carpenter treats wood. Every element on this screen is here for a reason. We reject the "widgetization" of the web—the soulless templates and the algorithmic layouts that make every experience feel identical.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 my-16">
+<div class="space-y-4">
+<h3 class="font-bold text-lg uppercase tracking-wider text-on-surface">The Intentional Margin</h3>
+<p class="text-base text-on-surface-variant">Whitespace is not empty; it is structural. It provides the air necessary for ideas to breathe and for the reader to reflect.</p>
+</div>
+<div class="space-y-4">
+<h3 class="font-bold text-lg uppercase tracking-wider text-on-surface">The Durable Design</h3>
+<p class="text-base text-on-surface-variant">We build for longevity, not for the trend of the week. Our aesthetic is rooted in the timeless principles of typography and proportion.</p>
+</div>
+</div>
+<p>
+                        The Digital Monograph is our North Star. We aim to curate a tactile editorial experience that happens to live on a screen. By removing traditional UI furniture, we force the user to engage with the content as the primary interface.
+                    </p>
+</section>
+<!-- Pull Quote 2 -->
+<aside class="py-12 px-10 bg-surface-container-low border-r-4 border-primary text-right italic">
+<p class="text-2xl md:text-3xl font-medium leading-snug text-primary">
+                        "To create something essential, you must first remove everything that is not."
+                    </p>
+</aside>
+<section>
+<h2 class="text-3xl font-bold mb-8 text-on-surface">III. A Sovereignty of Self</h2>
+<p class="mb-12">
+                        Ultimately, min.work is about agency. It is about reclaiming your schedule, your environment, and your creative output from the systems designed to automate them. We are building a sanctuary for the modern craftsman, the writer, the designer, and the thinker.
+                    </p>
+<p class="mb-12">
+                        Join us in the pursuit of the meaningful. Less, but better.
+                    </p>
+</section>
+</div>
+<!-- Newsletter CTA -->
+<section class="mt-32 pt-24 border-t border-outline-variant/30">
+<div class="bg-surface-container p-12 text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">mail</span>
+<h2 class="text-4xl font-bold mb-4 tracking-tight">Join the Monograph</h2>
+<p class="text-lg text-on-surface-variant mb-10 max-w-md mx-auto italic">
+                        Weekly reflections on essentialism, design, and the art of focused work.
+                    </p>
+<form class="max-w-md mx-auto flex flex-col space-y-4">
+<input class="bg-transparent border-b-2 border-outline-variant/40 focus:border-primary outline-none py-3 text-center text-lg placeholder:text-on-surface-variant/50 focus:ring-0" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary py-4 px-12 font-bold tracking-[0.2em] uppercase text-sm hover:opacity-90 transition-opacity">
+                            Subscribe to min.work
+                        </button>
+</form>
+<p class="mt-6 text-[0.6875rem] uppercase tracking-[0.1em] text-on-surface-variant/60 italic">
+                        No noise. Just the essentials. Unsubscribe anytime.
+                    </p>
+</div>
+</section>
+</article>
+</main>
+<!-- Footer Navigation Shell -->
+<footer class="bg-[#ded9d4] dark:bg-[#1a1a1a] flex flex-row justify-between items-center w-full px-8 md:px-24 py-8 border-t border-[#dbc1ba]/15 font-serif Playfair Display text-[0.6875rem] uppercase tracking-[0.1em]">
+<div class="text-[#5f5e5e] dark:text-[#a0a0a0]">
+            © 2024 min.work. All rights reserved.
+        </div>
+<div class="flex space-x-8">
+<a class="text-[#5f5e5e] dark:text-[#a0a0a0] hover:text-[#2C2C2C] dark:hover:text-[#fef8f3] opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy</a>
+<a class="text-[#5f5e5e] dark:text-[#a0a0a0] hover:text-[#2C2C2C] dark:hover:text-[#fef8f3] opacity-80 hover:opacity-100 transition-opacity" href="#">Terms</a>
+<a class="text-[#5f5e5e] dark:text-[#a0a0a0] hover:text-[#2C2C2C] dark:hover:text-[#fef8f3] opacity-80 hover:opacity-100 transition-opacity" href="#">Archive</a>
+</div>
+</footer>
+</body></html>

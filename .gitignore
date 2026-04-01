@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+data/subscribers.json
+dist
+.wrangler
+OriginaDesign
+.venv-domain-skill
+domain-to-business
+domain-to-business.skill
+min-work-strategy.md

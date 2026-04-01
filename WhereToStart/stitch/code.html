@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "primary": "#97422a",
+              "on-primary-fixed": "#3b0900",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e6e2dd",
+              "background": "#fef8f3",
+              "surface-container-high": "#ece7e2",
+              "secondary": "#5f5e5e",
+              "tertiary-container": "#b65a40",
+              "surface-variant": "#e6e2dd",
+              "outline-variant": "#dbc1ba",
+              "on-tertiary": "#ffffff",
+              "inverse-on-surface": "#f5f0eb",
+              "primary-container": "#b65a40",
+              "surface-bright": "#fef8f3",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-error-container": "#93000a",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary-fixed-variant": "#474747",
+              "surface": "#fef8f3",
+              "on-primary-container": "#fffbff",
+              "on-background": "#1d1b19",
+              "on-secondary-container": "#656464",
+              "on-tertiary-fixed": "#3b0900",
+              "surface-container-low": "#f8f3ee",
+              "primary-fixed": "#ffdbd1",
+              "outline": "#88726c",
+              "on-surface-variant": "#55423d",
+              "error": "#ba1a1a",
+              "tertiary-fixed-dim": "#ffb5a0",
+              "inverse-surface": "#32302d",
+              "secondary-fixed": "#e4e2e1",
+              "on-tertiary-fixed-variant": "#7b2e18",
+              "inverse-primary": "#ffb5a0",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1d1b19",
+              "tertiary-fixed": "#ffdbd1",
+              "surface-container": "#f2ede8",
+              "surface-dim": "#ded9d4",
+              "tertiary": "#97422a",
+              "secondary-container": "#e4e2e1",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#ffb5a0",
+              "surface-tint": "#9a452c",
+              "on-primary-fixed-variant": "#7b2e18"
+            },
+            fontFamily: {
+              "sans": ["Playfair Display", "serif"],
+              "serif": ["Playfair Display", "serif"],
+              "headline": ["Playfair Display", "serif"],
+              "body": ["Playfair Display", "serif"],
+              "label": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Playfair Display', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        ::selection { background: #97422a; color: white; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation -->
+<nav class="bg-[#fef8f3] dark:bg-[#121212] flex justify-between items-center w-full px-8 md:px-24 py-6 max-w-screen-2xl mx-auto fixed top-0 left-0 right-0 z-50">
+<div class="text-2xl font-bold tracking-tighter text-[#2C2C2C] dark:text-[#fef8f3]">min.work</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="text-[#2C2C2C] dark:text-[#ded9d4] hover:text-[#97422a] transition-colors duration-300 font-serif text-sm" href="#">About</a>
+<a class="text-[#2C2C2C] dark:text-[#ded9d4] hover:text-[#97422a] transition-colors duration-300 font-serif text-sm" href="#">Blog</a>
+<button class="bg-primary text-on-primary px-6 py-2 text-sm tracking-widest uppercase transition-transform scale-95 duration-200 ease-in-out active:scale-90">Subscribe</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary">menu</span>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 md:px-24 max-w-screen-2xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-48 mt-24">
+<div class="flex flex-col md:flex-row items-baseline gap-8 md:gap-24">
+<h1 class="text-6xl md:text-[7rem] leading-[0.9] font-black tracking-tight max-w-4xl">
+                    Do less.<br/>
+<span class="text-primary italic">Do it better.</span>
+</h1>
+<div class="max-w-xs pt-12 md:pt-0">
+<p class="text-secondary leading-relaxed mb-8">A curation of high-end editorial experiences designed to force a pause in a world of constant motion.</p>
+<div class="h-0.5 w-12 bg-primary"></div>
+</div>
+</div>
+</section>
+<!-- Bento Principles Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-48">
+<div class="md:col-span-8 bg-surface-container-low p-12 md:p-20 relative overflow-hidden flex flex-col justify-end min-h-[500px]">
+<img alt="" class="absolute inset-0 w-full h-full object-cover opacity-10 mix-blend-multiply grayscale" data-alt="Minimalist desk setup with a single ceramic cup and an open book on a clean wooden surface, soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqBzfsh4kAa3Bd-nlsH8qIMqrduu-30F9m4labJP9u7D0NR0XSm3_P9DhaMU4Teao1LeQtFeVRAnJcwjez7xOiMBIayZ7HtzDwuwOlLQftUocjbiOzDOv6fd606g7uDRfrG-xO--hTMP7o7o_qO8cZViXHlgQfjzq_JdfFe_Vng2ReiaCyE7PMBY_d6z5U6jLRdEOgfdUu-g--LrzdyTgi3EEPp70hA3x8H_cTsnkQ2dKomVdlF9SeM7X8AnBCOqictb_swluJ1UU"/>
+<span class="text-primary text-[0.6875rem] uppercase tracking-[0.2em] mb-4">Principle I</span>
+<h3 class="text-4xl md:text-5xl font-bold mb-6">Minimum viable effort</h3>
+<p class="text-on-surface-variant max-w-md leading-relaxed">Optimization is often a distraction from the essential. Find the smallest action that creates the largest impact.</p>
+</div>
+<div class="md:col-span-4 flex flex-col gap-12">
+<div class="bg-surface-container p-12 flex-1 border-b-2 border-primary/10">
+<span class="text-primary text-[0.6875rem] uppercase tracking-[0.2em] mb-4 block">Principle II</span>
+<h3 class="text-3xl font-bold mb-4">Systems over willpower</h3>
+<p class="text-secondary text-sm leading-relaxed">Willpower is a finite resource. Design environments that make the right choices inevitable.</p>
+</div>
+<div class="bg-surface-container-high p-12 flex-1">
+<span class="text-primary text-[0.6875rem] uppercase tracking-[0.2em] mb-4 block">Principle III</span>
+<h3 class="text-3xl font-bold mb-4">Rest is productive</h3>
+<p class="text-secondary text-sm leading-relaxed">The space between the notes is what makes the music. True productivity requires silence.</p>
+</div>
+</div>
+</section>
+<!-- Newsletter Signup -->
+<section class="mb-48 py-24 border-y border-outline-variant/15 flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="max-w-md">
+<h2 class="text-4xl font-bold mb-4">The Monday Monograph</h2>
+<p class="text-secondary leading-relaxed">Weekly reflections on essentialism, craft, and the art of slowing down. Delivered every Monday morning.</p>
+</div>
+<div class="w-full md:w-auto">
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="bg-transparent border-b border-outline-variant py-4 px-2 w-full md:w-80 focus:border-primary outline-none text-on-surface transition-colors" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary px-10 py-4 text-xs tracking-[0.2em] uppercase font-bold hover:bg-primary-container transition-colors">
+                        Join
+                    </button>
+</form>
+</div>
+</section>
+<!-- Latest Posts -->
+<section class="mb-48">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-5xl font-black mb-4">Archive</h2>
+<div class="h-1 w-24 bg-primary-container"></div>
+</div>
+<a class="text-primary text-xs uppercase tracking-[0.2em] font-bold border-b-2 border-primary/20 pb-1 hover:border-primary transition-all" href="#">View All Entries</a>
+</div>
+<div class="space-y-24">
+<!-- Post 1 -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center group">
+<div class="md:col-span-1 text-primary-container font-bold text-lg opacity-40">01</div>
+<div class="md:col-span-5 aspect-[4/3] bg-surface-container-high relative overflow-hidden">
+<img alt="" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A solitary pine tree standing on a misty mountain ridge in monochrome, clean composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoBuyiDzeHbY5GpolZvaTDcw6ijH44AYAjdDakJrJcL1qkfAkFr3t66YLNN_d2Qz3KtF6fEB1kiRWVKvYLjovbcrvYhNa-c5rScvYviDCmPEFjfc9Q3fa2CvpqsN-JUJIrtrrKaklA6KjjK6QZyjjAdxxt7xkFtlM3zz9VwW0bj2x6qm1nHOc4veQLJExqgly14l1fLSGmuYkesKEQ0_c5dIllnE97gWiciXlGkvZGnBAbrpwobZs0HeZJa9spZM26qTRyg-7yMKY"/>
+</div>
+<div class="md:col-span-6 flex flex-col justify-center">
+<div class="flex gap-4 mb-4">
+<span class="text-[0.6875rem] uppercase tracking-[0.15em] text-secondary">October 14, 2024</span>
+<span class="text-[0.6875rem] uppercase tracking-[0.15em] text-primary">Philosophy</span>
+</div>
+<h3 class="text-4xl font-bold mb-6 group-hover:text-primary transition-colors">The Architecture of Silence</h3>
+<p class="text-secondary leading-relaxed mb-8 max-w-lg">How the physical spaces we inhabit dictate the frequency of our thoughts and the depth of our creative output.</p>
+<a class="flex items-center gap-2 text-on-surface font-bold text-sm tracking-widest uppercase group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-xs group-hover/link:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Post 2 -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center group">
+<div class="md:col-span-1 text-primary-container font-bold text-lg opacity-40">02</div>
+<div class="md:col-span-5 md:order-last aspect-[4/3] bg-surface-container-high relative overflow-hidden">
+<img alt="" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist architecture with sharp shadows on a warm plaster wall, clean lines and geometric shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRItlnOKFe8yogsMm3219xf9urOib-wnPTfhPodKFc2zT_O6ZFpdUTxXYJBbOfAAHcn_Nwjd7TWf9f_yXVH97OACMgLg61fPvvzgQtL_NluIf5JGpt-1RuaclJHuwnYQkX27E0McXPnOcn41Hu9QihmOTUnqGgcNcIEGuKgv5qRRLJiTbITAOqkJBgplts3qTZtoeqqLzMfyhw_8CoUhvufULie7KAJLykTZUWIYXtxKsIlkjaHL7x8JHujpTJ2BEzzg-alnuzUHs"/>
+</div>
+<div class="md:col-span-6 flex flex-col justify-center text-right md:items-end">
+<div class="flex gap-4 mb-4">
+<span class="text-[0.6875rem] uppercase tracking-[0.15em] text-primary">Systems</span>
+<span class="text-[0.6875rem] uppercase tracking-[0.15em] text-secondary">September 28, 2024</span>
+</div>
+<h3 class="text-4xl font-bold mb-6 group-hover:text-primary transition-colors">Digital Asceticism</h3>
+<p class="text-secondary leading-relaxed mb-8 max-w-lg">Reclaiming the focus stolen by algorithmic loops. A guide to deleting what doesn't serve the craft.</p>
+<a class="flex items-center gap-2 text-on-surface font-bold text-sm tracking-widest uppercase group/link" href="#">
+<span class="material-symbols-outlined text-xs group-hover/link:-translate-x-2 transition-transform">arrow_back</span>
+                            Read Entry
+                        </a>
+</div>
+</article>
+<!-- Post 3 -->
+<article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center group">
+<div class="md:col-span-1 text-primary-container font-bold text-lg opacity-40">03</div>
+<div class="md:col-span-5 aspect-[4/3] bg-surface-container-high relative overflow-hidden">
+<img alt="" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a vintage typewriter on a dark wooden desk with soft dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMRDuFn4_1vW2Fy_JEvQWNHuXLlqKRLFO-sWYXH2lIWB73IQirvi3Yd6_1qoCtZRfzqxlaJOMWz-9_iEZ-9ZWqIXveS4vpCSvgbb-umE47A70ZF6BjTc8CNEC5Ps6ElJWe1RUJWWQYwCu1MCMrc1kB0AIjIxll-klAz7BPxz3Hod8FTC4xZfJS4K7lEqN228iOAjw-v46UhWOhW8t6LlGyThwEH0OCEVr9g1NIhARhl30xR-J3_2jJbM-IoBqFuCSXveYBgmi9llk"/>
+</div>
+<div class="md:col-span-6 flex flex-col justify-center">
+<div class="flex gap-4 mb-4">
+<span class="text-[0.6875rem] uppercase tracking-[0.15em] text-secondary">September 12, 2024</span>
+<span class="text-[0.6875rem] uppercase tracking-[0.15em] text-primary">Craft</span>
+</div>
+<h3 class="text-4xl font-bold mb-6 group-hover:text-primary transition-colors">The High Cost of Speed</h3>
+<p class="text-secondary leading-relaxed mb-8 max-w-lg">Why artisan workflows produce superior results even when they appear inefficient by modern standards.</p>
+<a class="flex items-center gap-2 text-on-surface font-bold text-sm tracking-widest uppercase group/link" href="#">
+                            Read Entry
+                            <span class="material-symbols-outlined text-xs group-hover/link:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#ded9d4] dark:bg-[#1a1a1a] flex flex-col md:flex-row justify-between items-center w-full px-8 md:px-24 py-12 border-t border-[#dbc1ba]/15">
+<div class="flex flex-col gap-4 mb-8 md:mb-0">
+<div class="text-lg font-bold tracking-tighter text-on-background">min.work</div>
+<p class="font-serif Playfair Display text-[0.6875rem] uppercase tracking-[0.1em] text-[#5f5e5e] dark:text-[#a0a0a0]">
+                © 2024 min.work. All rights reserved.
+            </p>
+</div>
+<div class="flex flex-row gap-12 items-center">
+<a class="font-serif Playfair Display text-[0.6875rem] uppercase tracking-[0.1em] text-[#5f5e5e] dark:text-[#a0a0a0] opacity-80 hover:opacity-100 transition-opacity hover:text-[#2C2C2C] dark:hover:text-[#fef8f3]" href="#">Privacy</a>
+<a class="font-serif Playfair Display text-[0.6875rem] uppercase tracking-[0.1em] text-[#5f5e5e] dark:text-[#a0a0a0] opacity-80 hover:opacity-100 transition-opacity hover:text-[#2C2C2C] dark:hover:text-[#fef8f3]" href="#">Terms</a>
+<a class="font-serif Playfair Display text-[0.6875rem] uppercase tracking-[0.1em] text-[#5f5e5e] dark:text-[#a0a0a0] opacity-80 hover:opacity-100 transition-opacity hover:text-[#2C2C2C] dark:hover:text-[#fef8f3]" href="#">Archive</a>
+</div>
+<div class="mt-8 md:mt-0 flex gap-4">
+<span class="material-symbols-outlined text-primary text-xl">stat_0</span>
+<span class="material-symbols-outlined text-primary text-xl">circle</span>
+<span class="material-symbols-outlined text-primary text-xl">square</span>
+</div>
+</footer>
+</body></html>
