@@ -4,7 +4,10 @@ data/subscribers.json
 dist
 .wrangler
 OriginaDesign
+.cache
 .venv-domain-skill
 domain-to-business
 domain-to-business.skill
 min-work-strategy.md
+again
+min.work_gazette

@@ -1,6 +1,6 @@
 # min.work
 
-Editorial site for essays, archive pages, and email capture.
+The Idle Gazette editorial site for dispatches, essays, archive pages, and email capture.
 
 ## Local
 
@@ -10,6 +10,12 @@ npm start
 ```
 
 Open `http://localhost:3000`.
+
+Key routes:
+
+- `/`
+- `/blog`
+- `/about`
 
 ## Static build
 

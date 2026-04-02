@@ -9,81 +9,62 @@ export function renderNewsletterSection({
   pathName,
   newsletterState,
   eyebrow = "",
-  compact = false,
 }) {
   const message = getNewsletterMessage(newsletterState);
 
   return `
-    <section id="newsletter" class="newsletter-section${compact ? " newsletter-section--compact" : ""}">
-      <div>
-        ${eyebrow ? `<p class="section-kicker">${escapeHtml(eyebrow)}</p>` : ""}
-        <h2 class="newsletter-title">${escapeHtml(heading)}</h2>
-        <p class="newsletter-copy">${escapeHtml(copy)}</p>
+    <section id="newsletter" class="max-w-xl mx-auto mb-24 px-6">
+      <div class="border-[4px] border-double border-on-background p-10 bg-surface-container relative overflow-hidden">
+        <div class="absolute -top-4 -right-4 w-12 h-12 border-b border-l border-on-background bg-background rotate-45"></div>
+        <h2 class="font-label text-sm tracking-widest text-center uppercase mb-6 border-b border-on-background/20 pb-2">${escapeHtml(heading)}</h2>
+        <div class="font-body mb-8 italic text-center">"${escapeHtml(copy)}"</div>
+        <form class="flex flex-col gap-6" action="/subscribe" method="post" data-newsletter-form>
+          <input type="hidden" name="source" value="${escapeHtml(source)}" />
+          <input type="hidden" name="redirectTo" value="${escapeHtml(pathName)}" />
+          <div class="flex flex-col">
+            <label class="font-label text-[10px] uppercase tracking-[0.2em] mb-1" for="nl-email-${escapeHtml(source)}">${escapeHtml(eyebrow || "Electronic Post")}</label>
+            <input
+              id="nl-email-${escapeHtml(source)}"
+              class="bg-transparent border-0 border-b border-on-surface/40 focus:ring-0 focus:border-primary px-0 font-body text-lg italic w-full"
+              name="email"
+              type="email"
+              placeholder="your@stationary.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <button class="w-full ink-bleed text-on-primary font-label py-4 tracking-[0.3em] uppercase hover:opacity-90 transition-opacity" type="submit">${escapeHtml(buttonLabel)}</button>
+          <p class="newsletter-feedback${message ? ` is-${message.tone}` : ""}" data-newsletter-feedback>${message ? escapeHtml(message.text) : ""}</p>
+        </form>
+        <p class="text-[9px] font-label text-center mt-6 opacity-40 tracking-widest">MDCCCLXXXIV — POST PAID IN THE CITY OF LONDON</p>
       </div>
-      <form class="newsletter-form" action="/subscribe" method="post" data-newsletter-form>
-        <input type="hidden" name="source" value="${escapeHtml(source)}" />
-        <input type="hidden" name="redirectTo" value="${escapeHtml(pathName)}" />
-        <div class="newsletter-row">
-          <label class="sr-only" for="newsletter-email-${escapeHtml(source)}">Email address</label>
-          <input
-            id="newsletter-email-${escapeHtml(source)}"
-            class="newsletter-input"
-            name="email"
-            type="email"
-            placeholder="email@address.com"
-            autocomplete="email"
-            required
-          />
-          <button class="newsletter-button" type="submit">${escapeHtml(buttonLabel)}</button>
-        </div>
-        <p
-          class="newsletter-feedback${message ? ` is-${message.tone}` : ""}"
-          data-newsletter-feedback
-        >${message ? escapeHtml(message.text) : ""}</p>
-      </form>
     </section>
   `;
 }
 
-export function renderHomePostPreview(post, index) {
-  const reverseClass = index % 2 === 1 ? " post-preview--reverse" : "";
-  const number = String(index + 1).padStart(2, "0");
+export function renderDispatchItem(post, { hidden = false } = {}) {
+  const hiddenAttributes = hidden ? " data-archive-hidden hidden" : "";
 
   return `
-    <article class="post-preview${reverseClass}">
-      <div class="post-preview-number">${number}</div>
-      <a class="post-preview-media" href="/blog/${escapeHtml(post.slug)}">
-        <img src="${escapeHtml(post.thumbnail)}" alt="${escapeHtml(post.imageAlt)}" />
-      </a>
-      <div class="post-preview-copy">
-        <p class="post-meta">
-          <span>${escapeHtml(post.formattedDateLong)}</span>
-          <span>${escapeHtml(post.category)}</span>
-        </p>
-        <h3 class="post-preview-title">
+    <article class="group flex flex-col md:flex-row justify-between items-start md:items-center py-8 border-b border-on-background hover:bg-surface-container transition-all px-2"${hiddenAttributes}>
+      <div class="mb-4 md:mb-0 max-w-xl">
+        <span class="font-label text-xs uppercase tracking-widest text-primary mb-2 block">${escapeHtml(post.formattedDate)}</span>
+        <h3 class="text-2xl font-headline font-bold mb-2">
           <a href="/blog/${escapeHtml(post.slug)}">${escapeHtml(post.title)}</a>
         </h3>
-        <p class="post-preview-excerpt">${escapeHtml(post.excerpt)}</p>
-        <a class="read-link" href="/blog/${escapeHtml(post.slug)}">Read entry</a>
+        <p class="font-body italic text-on-surface/70 text-base">${escapeHtml(post.excerpt)}</p>
+      </div>
+      <div class="flex items-center gap-6 flex-shrink-0">
+        <span class="material-symbols-outlined text-on-surface/40">${escapeHtml(post.icon)}</span>
+        <span class="font-label text-sm tracking-widest uppercase">${escapeHtml(post.readingTime)}</span>
+        <a href="/blog/${escapeHtml(post.slug)}" aria-label="Read ${escapeHtml(post.title)}">
+          <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+        </a>
       </div>
     </article>
   `;
 }
 
-export function renderArchiveListItem(post, hidden = false) {
-  return `
-    <article class="archive-item${hidden ? " archive-item--hidden" : ""}"${hidden ? ' data-archive-hidden hidden' : ""}>
-      <div class="archive-item-meta">
-        <span>${escapeHtml(post.formattedDateShort)}</span>
-        <span>${escapeHtml(post.readingTime)}</span>
-      </div>
-      <div class="archive-item-copy">
-        <h2 class="archive-item-title">
-          <a href="/blog/${escapeHtml(post.slug)}">${escapeHtml(post.title)}</a>
-        </h2>
-        <p class="archive-item-excerpt">${escapeHtml(post.excerpt)}</p>
-        <a class="read-link" href="/blog/${escapeHtml(post.slug)}">Read essay</a>
-      </div>
-    </article>
-  `;
+export function getPostHref(slug) {
+  return slug ? `/blog/${escapeHtml(slug)}` : "#";
 }

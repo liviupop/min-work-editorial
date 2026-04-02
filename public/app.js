@@ -23,9 +23,9 @@ document.querySelectorAll("[data-newsletter-form]").forEach((form) => {
     }
 
     submitButton.disabled = true;
-    submitButton.textContent = "Sending...";
+    submitButton.textContent = "Posting...";
     feedback.className = "newsletter-feedback";
-    feedback.textContent = "Adding you to the list...";
+    feedback.textContent = "Preparing your dispatch...";
 
     try {
       const payload = Object.fromEntries(new FormData(form).entries());

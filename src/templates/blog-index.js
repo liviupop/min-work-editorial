@@ -1,55 +1,50 @@
 import { renderLayout } from "./layout.js";
-import { renderArchiveListItem, renderNewsletterSection } from "./components.js";
+import { renderDispatchItem, renderNewsletterSection } from "./components.js";
 
 export function renderBlogIndexPage({ posts, newsletterState }) {
   const visiblePostCount = 4;
   const content = `
-    <div class="site-shell archive-page">
-      <section class="archive-hero">
-        <div>
-          <p class="archive-hero-label">Archive</p>
-        </div>
-        <div class="archive-hero-copy">
-          <h1>Writing</h1>
-          <p>
-            Essays on minimalism, purposeful work, and the digital monograph.
-            Curated thoughts for the intentional professional.
-          </p>
-        </div>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+
+      <!-- Archive header -->
+      <header class="mb-16 border-b border-[#1d1c10] pb-8">
+        <div class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary mb-4">Archive Ledger</div>
+        <h1 class="font-masthead text-5xl md:text-6xl font-black text-on-surface leading-tight mb-4">The Dispatch Ledger</h1>
+        <p class="font-body italic text-on-surface/70 text-lg max-w-xl">
+          Field reports, marginalia, and broadsheets from the productively idle.
+          Read them slowly, and linger wherever the ink looks freshest.
+        </p>
+      </header>
+
+      <!-- Post list -->
+      <section class="border-t border-on-background mb-12" aria-label="Gazette archive">
+        ${posts.map((post, index) => renderDispatchItem(post, { hidden: index >= visiblePostCount })).join("")}
       </section>
 
-      <section class="archive-list" aria-label="Blog archive">
-        ${posts
-          .map((post, index) => renderArchiveListItem(post, index >= visiblePostCount))
-          .join("")}
-      </section>
-
-      ${
-        posts.length > visiblePostCount
-          ? `<div class="catalogue-note">
-              <button class="archive-load-more" type="button" data-load-more>
-                Load more entries
-              </button>
-            </div>`
-          : ""
-      }
+      ${posts.length > visiblePostCount
+        ? `<div class="text-center mb-16">
+            <button class="font-label text-xs tracking-widest uppercase border border-on-background px-8 py-3 hover:bg-surface-container transition-colors" type="button" data-load-more>
+              Load more entries
+            </button>
+          </div>`
+        : ""}
 
       ${renderNewsletterSection({
-        heading: "Stay informed",
-        copy: "Get our monthly digest on minimalism and digital craft delivered to your inbox. No spam, just substance.",
+        heading: "Notice to Readers",
+        copy: "Receive the weekly broadsheet on the art of productive non-doing, delivered with no urgency and less sincerity than your average newsletter popup.",
         source: "archive",
-        buttonLabel: "Join the fold",
+        buttonLabel: "Subscribe",
         pathName: "/blog",
         newsletterState,
-        compact: true,
+        eyebrow: "Telegraph Address",
       })}
+
     </div>
   `;
 
   return renderLayout({
-    title: "Writing",
-    description:
-      "Browse the min.work archive: essays on quieter systems, better work, and editorial product design.",
+    title: "THE IDLE GAZETTE — Dispatches & Essays",
+    description: "Browse the Gazette archive of dispatches, marginalia, and idling essays.",
     pathName: "/blog",
     content,
   });

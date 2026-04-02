@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { renderAboutPage } from "../src/templates/about.js";
 import { loadAllPosts } from "../src/lib/posts.js";
 import { renderBlogIndexPage } from "../src/templates/blog-index.js";
 import { renderHomePage } from "../src/templates/home.js";
@@ -20,7 +21,8 @@ await fs.cp(publicDir, distDir, { recursive: true });
 
 const posts = await loadAllPosts();
 
-await writeHtml("index.html", renderHomePage({ posts: posts.slice(0, 3), newsletterState: "" }));
+await writeHtml("index.html", renderHomePage({ posts, newsletterState: "" }));
+await writeHtml("about/index.html", renderAboutPage());
 await writeHtml("404.html", renderNotFoundPage());
 await writeHtml("blog/index.html", renderBlogIndexPage({ posts, newsletterState: "" }));
 
@@ -39,7 +41,7 @@ for (const [index, post] of posts.entries()) {
   );
 }
 
-console.log(`Built ${posts.length + 3} HTML files into ${distDir}`);
+console.log(`Built ${posts.length + 4} HTML files into ${distDir}`);
 
 async function writeHtml(relativePath, html) {
   const filePath = path.join(distDir, relativePath);

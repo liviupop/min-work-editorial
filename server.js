@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import { loadAllPosts, loadPostBySlug } from "./src/lib/posts.js";
 import { addSubscriber } from "./src/lib/subscribers.js";
+import { renderAboutPage } from "./src/templates/about.js";
 import { renderBlogIndexPage } from "./src/templates/blog-index.js";
 import { renderHomePage } from "./src/templates/home.js";
 import { renderNotFoundPage } from "./src/templates/not-found.js";
@@ -23,13 +24,17 @@ app.get("/", async (req, res, next) => {
     const posts = await loadAllPosts();
     res.type("html").send(
       renderHomePage({
-        posts: posts.slice(0, 3),
+        posts,
         newsletterState: getNewsletterState(req),
       }),
     );
   } catch (error) {
     next(error);
   }
+});
+
+app.get("/about", (req, res) => {
+  res.type("html").send(renderAboutPage());
 });
 
 app.get("/blog", async (req, res, next) => {

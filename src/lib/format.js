@@ -1,21 +1,20 @@
-const shortDateFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "short",
+const gazetteDateFormatter = new Intl.DateTimeFormat("en-GB", {
   day: "numeric",
-  year: "numeric",
-});
-
-const longDateFormatter = new Intl.DateTimeFormat("en-US", {
   month: "long",
-  day: "numeric",
   year: "numeric",
 });
 
-export function formatShortDate(date) {
-  return shortDateFormatter.format(new Date(date));
+const issueDateFormatter = new Intl.DateTimeFormat("en-US", {
+  month: "long",
+  year: "numeric",
+});
+
+export function formatGazetteDate(date) {
+  return gazetteDateFormatter.format(new Date(date));
 }
 
-export function formatLongDate(date) {
-  return longDateFormatter.format(new Date(date));
+export function formatIssueDate(date) {
+  return issueDateFormatter.format(new Date(date));
 }
 
 export function getReadingTime(text) {
